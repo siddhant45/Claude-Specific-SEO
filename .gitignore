@@ -31,6 +31,13 @@ venv/
 env/
 .env/
 
+# Claude SEO managed runtime state (manual install mode writes these to the
+# checkout root; see scripts/runtime.py _data_dir)
+ms-playwright/
+runtime-state.json
+.venv.previous/
+.runtime-state.next
+
 # Secrets and credentials (NEVER commit these)
 .env
 .env.*
